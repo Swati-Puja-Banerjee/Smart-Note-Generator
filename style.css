@@ -1,0 +1,175 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+
+    background:linear-gradient(
+        135deg,
+        #4f46e5,
+        #7c3aed,
+        #2563eb
+    );
+
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.1rem;
+    opacity:0.9;
+}
+
+.sdg-badge{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 18px;
+    border-radius:30px;
+
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(10px);
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+}
+
+.glass-card{
+
+    background:rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.15);
+}
+
+.glass-card h2{
+    margin-bottom:15px;
+}
+
+input[type="file"]{
+    width:100%;
+    margin-bottom:15px;
+}
+
+textarea{
+
+    width:100%;
+    height:180px;
+
+    border:none;
+    border-radius:12px;
+
+    padding:15px;
+
+    resize:vertical;
+
+    font-family:inherit;
+    font-size:15px;
+
+    margin-bottom:15px;
+}
+
+button{
+
+    background:white;
+    color:#4f46e5;
+
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+#loading{
+
+    text-align:center;
+
+    font-size:18px;
+
+    margin:20px;
+
+    font-weight:600;
+}
+
+.output-section{
+    min-height:250px;
+}
+
+.output-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+pre{
+
+    white-space:pre-wrap;
+
+    line-height:1.8;
+
+    font-size:15px;
+}
+
+footer{
+
+    text-align:center;
+
+    padding:25px;
+
+    margin-top:20px;
+
+    opacity:0.9;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:2rem;
+    }
+
+    .output-header{
+        flex-direction:column;
+        gap:10px;
+    }
+}
